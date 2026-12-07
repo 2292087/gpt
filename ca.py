@@ -16,7 +16,7 @@ def divide(a, b):
     return a / b
 
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     print("Car Booking Calculator")
     print("Addition:", add(100, 50))
     print("Subtraction:", subtract(100, 50))
